@@ -322,7 +322,7 @@ export function RentalSection() {
             <WhatsAppIconButton
               href={buildRentalWhatsAppUrl('wedding celebration decor collections')}
               size="md"
-              variant="outlineGold"
+              variant="gold"
               className="mt-6"
             >
               WhatsApp Rental Desk
