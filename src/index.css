@@ -288,29 +288,29 @@
 }
 
 .hero-fade-up {
-  opacity: 0;
-  animation: heroFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  opacity: 1;
+  animation: heroFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 
 .hero-delay-1 {
-  animation-delay: 0.08s;
+  animation-delay: 0.04s;
 }
 
 .hero-delay-2 {
-  animation-delay: 0.22s;
+  animation-delay: 0.1s;
 }
 
 .hero-delay-3 {
-  animation-delay: 0.38s;
+  animation-delay: 0.18s;
 }
 
 .hero-delay-4 {
-  animation-delay: 0.52s;
+  animation-delay: 0.24s;
 }
 
 .hero-image-enter {
-  opacity: 0;
-  animation: heroImageZoomIn 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.16s forwards;
+  opacity: 1;
+  animation: heroImageZoomIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 
 /* Reduced motion safety */

@@ -65,6 +65,10 @@ export function HeroSection() {
     }, 6000);
 
     const onScroll = () => {
+      if (window.innerWidth < 1024) {
+        setParallaxY(0);
+        return;
+      }
       const y = window.scrollY;
       if (y < 900) {
         setParallaxY(Math.round(y * 0.14));
@@ -84,8 +88,8 @@ export function HeroSection() {
       <div className="relative overflow-hidden hero-gradient-animated">
         {/* Drifting Traditional Indian Background, Light Rays & Golden Glow */}
         <div
-          className="pointer-events-none absolute inset-0 overflow-hidden"
-          style={{ transform: `translate3d(0, ${parallaxY}px, 0)` }}
+          className="pointer-events-none absolute inset-0 z-0 overflow-hidden"
+          style={parallaxY ? { transform: `translate3d(0, ${parallaxY}px, 0)` } : undefined}
           aria-hidden="true"
         >
           {/* Subtle moving architectural / jaali pattern */}
@@ -163,7 +167,7 @@ export function HeroSection() {
         {/* Main Hero Two-Column Content */}
         <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 relative z-10 grid lg:grid-cols-12 items-center gap-8 sm:gap-10 pt-10 pb-16 sm:py-12 lg:py-12">
           {/* Left Copy Column */}
-          <div className="lg:col-span-6 relative z-20 min-w-0">
+          <div className="lg:col-span-6 relative z-20 min-w-0 isolate">
             <p className="hero-fade-up hero-delay-1 text-[11px] sm:text-[13px] font-medium uppercase tracking-[0.3em] sm:tracking-[0.34em] text-[#EFE6D2]">
               The Art of
             </p>
