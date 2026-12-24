@@ -339,25 +339,27 @@ export function ProductsSection() {
                     </div>
 
                     {/* Actions */}
-                    <div className="mt-4 flex flex-wrap sm:flex-nowrap items-center gap-2">
+                    <div className="mt-4 flex flex-nowrap items-center gap-2">
                       <button
                         type="button"
                         onClick={() => setSelectedProduct(product)}
-                        className="inline-flex h-10 items-center justify-center gap-1.5 rounded-full border border-heritage-green/35 bg-heritage-cream px-3.5 text-[11px] font-semibold uppercase tracking-wider text-heritage-green-dark transition-colors hover:border-heritage-green hover:bg-heritage-green/5 flex-shrink-0"
+                        className="inline-flex h-10 items-center justify-center gap-1.5 rounded-full border border-heritage-green/35 bg-heritage-cream px-3.5 text-[11px] font-semibold uppercase tracking-wider text-heritage-green-dark transition-colors hover:border-heritage-green hover:bg-heritage-green/5 flex-shrink-0 whitespace-nowrap"
                       >
                         <Eye className="w-3.5 h-3.5" />
                         Details
                       </button>
 
-                      <WhatsAppIconButton
-                        href={buildProductWhatsAppUrl(product.name)}
-                        size="sm"
-                        variant="green"
-                        fullWidth
-                        ariaLabel={`Enquire about ${product.name} on WhatsApp`}
-                      >
-                        WhatsApp
-                      </WhatsAppIconButton>
+                      <div className="flex-1 min-w-0">
+                        <WhatsAppIconButton
+                          href={buildProductWhatsAppUrl(product.name)}
+                          size="sm"
+                          variant="green"
+                          fullWidth
+                          ariaLabel={`Enquire about ${product.name} on WhatsApp`}
+                        >
+                          WhatsApp
+                        </WhatsAppIconButton>
+                      </div>
                     </div>
                   </div>
                 </motion.article>

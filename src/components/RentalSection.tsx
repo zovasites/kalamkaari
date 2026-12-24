@@ -118,16 +118,17 @@ export function RentalSection() {
         {/* Editorial Wedding Feature Banner */}
         <ScrollReveal
           delay={0.1}
-          className="mt-10 mx-auto max-w-3xl rounded-full border border-heritage-gold/40 bg-black/20 backdrop-blur-sm px-6 py-3 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs uppercase tracking-[0.2em] text-heritage-gold-pale"
+          className="mt-10 mx-auto max-w-3xl rounded-2xl sm:rounded-full border border-heritage-gold/40 bg-black/20 backdrop-blur-sm px-5 sm:px-6 py-3.5 sm:py-3 flex flex-col sm:flex-row items-center justify-center text-center gap-x-6 gap-y-2 text-[11px] sm:text-xs uppercase tracking-[0.16em] sm:tracking-[0.2em] text-heritage-gold-pale"
         >
-          <span className="inline-flex items-center gap-2">
-            <CalendarHeart className="w-4 h-4 text-heritage-gold-light" />
-            Dedicated Rental Wing
+          <span className="inline-flex items-center justify-center gap-2 whitespace-nowrap">
+            <CalendarHeart className="w-4 h-4 text-heritage-gold-light flex-shrink-0" />
+            <span>Dedicated Rental Wing</span>
           </span>
           <span className="hidden sm:inline text-heritage-gold/60">&bull;</span>
-          <span className="inline-flex items-center gap-2">
-            <Sparkles className="w-4 h-4 text-heritage-gold-light" />
-            Rental Pricing Shared on Enquiry
+          <span className="h-px w-16 bg-heritage-gold/30 sm:hidden" aria-hidden="true" />
+          <span className="inline-flex items-center justify-center gap-2">
+            <Sparkles className="w-4 h-4 text-heritage-gold-light flex-shrink-0" />
+            <span>Rental Pricing Shared on Enquiry</span>
           </span>
         </ScrollReveal>
 
