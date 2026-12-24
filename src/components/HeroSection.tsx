@@ -198,10 +198,10 @@ export function HeroSection() {
 
               <a
                 href="#rentals"
-                className="inline-flex items-center justify-center gap-2.5 rounded-full border border-[#E3B45A]/65 bg-transparent px-6 sm:px-7 py-3.5 text-xs sm:text-[13px] font-semibold uppercase tracking-[0.14em] text-[#FAF6EE] transition-colors duration-300 hover:bg-[#FAF6EE]/10 hover:border-[#E3B45A]"
+                className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#E4B85E] to-[#CFA042] px-6 sm:px-7 py-3.5 text-xs sm:text-[13px] font-semibold uppercase tracking-[0.14em] text-[#102E20] shadow-[0_14px_30px_-10px_rgba(227,180,90,0.45)] transition-transform duration-300 hover:-translate-y-0.5"
               >
                 <span>Brass Rentals</span>
-                <CalendarDays className="w-4 h-4 text-[#E3B45A]" />
+                <CalendarDays className="w-4 h-4 text-[#102E20] transition-transform duration-300 group-hover:translate-x-0.5" />
               </a>
             </div>
           </div>

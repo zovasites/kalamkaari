@@ -35,27 +35,58 @@ export function RentalSection() {
   return (
     <section
       id="rentals"
-      className="relative py-24 sm:py-32 overflow-hidden bg-maroon-gradient text-heritage-ivory"
+      className="relative py-24 sm:py-32 overflow-hidden hero-gradient-animated text-heritage-ivory"
     >
-      {/* Opulent wedding backdrop image blended gracefully */}
-      <div className="absolute inset-0">
-        <img
-          src="/images/rental-wedding.jpg"
-          alt="Luxury South Indian wedding decor arrangement with ornate brass and seer plates"
-          loading="lazy"
-          className="h-full w-full object-cover opacity-22 mix-blend-luminosity scale-105"
-        />
+      {/* Matching Hero Animated Emerald-Gold Luxury Background */}
+      <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+        <div className="hero-jaali-drift absolute inset-0 opacity-70" />
+        <div className="hero-light-rays absolute -inset-y-24 -inset-x-1/4" />
+
         <div
-          className="absolute inset-0"
+          className="hero-aurora-left absolute -top-24 -left-24 h-[520px] w-[520px] sm:h-[640px] sm:w-[640px] rounded-full blur-3xl"
           style={{
             background:
-              'linear-gradient(180deg, rgba(62, 7, 13, 0.92) 0%, rgba(110, 15, 25, 0.80) 48%, rgba(56, 6, 12, 0.94) 100%)',
+              'radial-gradient(circle, rgba(28, 122, 77, 0.42) 0%, rgba(16, 78, 49, 0.18) 45%, transparent 72%)',
+          }}
+        />
+
+        <div
+          className="hero-gold-glow absolute top-1/2 right-[2%] -translate-y-1/2 h-[540px] w-[540px] sm:h-[680px] sm:w-[680px] rounded-full blur-3xl"
+          style={{
+            background:
+              'radial-gradient(circle, rgba(232, 188, 100, 0.30) 0%, rgba(217, 154, 32, 0.14) 42%, transparent 72%)',
+          }}
+        />
+
+        <svg
+          viewBox="0 0 400 400"
+          className="hero-mandala-spin pointer-events-none absolute -right-28 top-1/2 -translate-y-1/2 w-[560px] h-[560px] sm:w-[700px] sm:h-[700px] text-[#E8BC64]"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="0.9"
+        >
+          <circle cx="200" cy="200" r="185" strokeDasharray="4 6" />
+          <circle cx="200" cy="200" r="158" />
+          <circle cx="200" cy="200" r="118" />
+          <circle cx="200" cy="200" r="76" strokeDasharray="3 5" />
+          <circle cx="200" cy="200" r="36" />
+          {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((deg) => (
+            <g key={deg} transform={`rotate(${deg} 200 200)`}>
+              <path d="M200 22 C222 72 222 106 200 132 C178 106 178 72 200 22 Z" />
+              <path d="M200 124 C212 146 212 162 200 176 C188 162 188 146 200 124 Z" />
+            </g>
+          ))}
+        </svg>
+
+        <div
+          className="hero-light-sweep absolute inset-y-0 left-0 w-1/3"
+          style={{
+            background:
+              'linear-gradient(90deg, transparent 0%, rgba(247, 223, 158, 0.22) 50%, transparent 100%)',
           }}
         />
       </div>
 
-      {/* Subtle golden lattice texture & particles */}
-      <div className="absolute inset-0 bg-jaali-dark opacity-70" aria-hidden="true" />
       <GoldenParticles count={16} />
 
       {/* Top & bottom delicate gold lines */}
@@ -113,7 +144,7 @@ export function RentalSection() {
                 viewport={{ once: true, amount: 0.16 }}
                 transition={{ duration: 0.65, delay: idx * 0.08 }}
                 whileHover={prefersReduced ? undefined : { y: -6 }}
-                className={`group relative flex flex-col overflow-hidden rounded-2xl border border-heritage-gold/40 bg-heritage-maroon-dark/70 backdrop-blur-md shadow-[0_24px_60px_-24px_rgba(0,0,0,0.65)] transition-colors duration-300 hover:border-heritage-gold-light ${
+                className={`group relative flex flex-col overflow-hidden rounded-2xl border border-heritage-gold/40 bg-[#0B2A1C]/75 backdrop-blur-md shadow-[0_24px_60px_-24px_rgba(0,0,0,0.65)] transition-colors duration-300 hover:border-heritage-gold-light ${
                   isHeroSpan ? 'lg:col-span-1' : ''
                 }`}
               >
@@ -318,7 +349,7 @@ export function RentalSection() {
               exit={prefersReduced ? undefined : { opacity: 0, scale: 0.94 }}
               transition={{ duration: 0.25 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-3xl max-h-[92svh] overflow-y-auto rounded-2xl border border-heritage-gold/50 bg-heritage-maroon-dark shadow-2xl"
+              className="relative w-full max-w-3xl max-h-[92svh] overflow-y-auto rounded-2xl border border-heritage-gold/50 bg-[#0B2A1C] shadow-2xl"
             >
               <div className="flex items-center justify-between px-5 py-3.5 border-b border-heritage-gold/25">
                 <h3 className="font-serif text-xl sm:text-2xl font-semibold text-heritage-ivory">
