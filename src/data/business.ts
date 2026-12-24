@@ -29,8 +29,8 @@ export const BUSINESS_INFO: BusinessConfig = {
   },
   // Official unmodified Kalamkaari Home Decor logo
   logoUrl: '/logo.jpg',
-  // Leave empty until official opening hours are configured by the business.
-  openingHours: [],
+  // Official store opening hours confirmed by the business.
+  openingHours: [{ day: 'Open Daily', hours: '9:30 AM – 9:00 PM' }],
   // Official Google Maps short link provided by the business.
   // Embed URL targets the Kalamkaari Home Decors storefront listing in Kollampalayam, Erode.
   // (If you want a pixel-exact pin from your short link, paste Google Maps Share -> Embed URL here.)

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { Eye, Images, RefreshCw, Search, ShieldCheck, SlidersHorizontal, X } from 'lucide-react';
+import { Eye, Flame, Images, Layers, LayoutGrid, RefreshCw, Search, ShieldCheck, SlidersHorizontal, Sparkles, Trees, X } from 'lucide-react';
 import { catalogService } from '../data/catalogService';
 import type { ProductCategoryId, SaleProduct } from '../types/catalog';
 import { buildProductWhatsAppUrl } from '../utils/whatsapp';
@@ -27,6 +27,17 @@ export function ProductsSection() {
     }, 5000);
     return () => window.clearInterval(timer);
   }, [prefersReduced]);
+
+  useEffect(() => {
+    const onFilterEvent = (e: Event) => {
+      const detail = (e as CustomEvent<{ category?: FilterId; query?: string }>).detail;
+      if (!detail) return;
+      setActiveFilter(detail.category ?? 'all');
+      setSearchQuery(detail.query ?? '');
+    };
+    window.addEventListener('kalamkaari:filter', onFilterEvent);
+    return () => window.removeEventListener('kalamkaari:filter', onFilterEvent);
+  }, []);
 
   const filteredProducts = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
@@ -69,7 +80,7 @@ export function ProductsSection() {
         <SectionHeading
           eyebrow="Curated Catalogue For Sale"
           title="Our Signature Collections"
-          subtitle={`Browse ${allProducts.length} handcrafted and curated decor categories across materials, fine woods, statement accents, and sacred cultural treasures. Prices, designs, and availability are shared directly upon enquiry.`}
+          subtitle="Explore our exclusive collection of 1000+ traditional and contemporary home decor pieces. Prices, designs, and availability are shared directly upon enquiry."
         />
 
         {/* Filter Bar & Search */}
@@ -78,31 +89,50 @@ export function ProductsSection() {
             <button
               type="button"
               onClick={() => setActiveFilter('all')}
-              className={`relative rounded-full px-5 py-2.5 text-xs sm:text-[13px] font-semibold tracking-wider uppercase transition-all duration-300 border ${
+              className={`group relative inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs sm:text-[13px] font-semibold tracking-wider uppercase transition-all duration-300 border ${
                 activeFilter === 'all'
                   ? 'bg-heritage-green text-heritage-ivory border-heritage-green shadow-green-glow'
-                  : 'bg-heritage-ivory text-heritage-brown border-heritage-gold/35 hover:border-heritage-gold hover:text-heritage-green'
+                  : 'bg-heritage-ivory text-heritage-brown border-heritage-gold/35 hover:border-heritage-gold hover:text-heritage-green hover:shadow-[0_0_16px_-4px_rgba(217,154,32,0.45)]'
               }`}
             >
-              All Collections ({allProducts.length})
+              <LayoutGrid
+                className={`w-3.5 h-3.5 transition-transform duration-300 group-hover:scale-110 ${
+                  activeFilter === 'all' ? 'text-heritage-gold-light' : 'text-heritage-gold-dark'
+                }`}
+              />
+              All Collections
             </button>
 
             {categories.map((cat) => {
-              const count = catalogService.getCategoryCount(cat.id);
               const isActive = activeFilter === cat.id;
+              const CatIcon =
+                cat.id === 'material'
+                  ? Layers
+                  : cat.id === 'wooden'
+                  ? Trees
+                  : cat.id === 'decorative'
+                  ? Sparkles
+                  : Flame;
               return (
                 <button
                   key={cat.id}
                   type="button"
                   onClick={() => setActiveFilter(cat.id)}
-                  className={`relative rounded-full px-5 py-2.5 text-xs sm:text-[13px] font-semibold tracking-wider uppercase transition-all duration-300 border ${
+                  className={`group relative inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs sm:text-[13px] font-semibold tracking-wider uppercase transition-all duration-300 border ${
                     isActive
                       ? 'bg-heritage-green text-heritage-ivory border-heritage-green shadow-green-glow'
-                      : 'bg-heritage-ivory text-heritage-brown border-heritage-gold/35 hover:border-heritage-gold hover:text-heritage-green'
+                      : 'bg-heritage-ivory text-heritage-brown border-heritage-gold/35 hover:border-heritage-gold hover:text-heritage-green hover:shadow-[0_0_16px_-4px_rgba(217,154,32,0.45)]'
                   }`}
                 >
-                  <span className="hidden sm:inline opacity-75 mr-1">{cat.code}.</span>
-                  {cat.shortLabel} ({count})
+                  <CatIcon
+                    className={`w-3.5 h-3.5 transition-transform duration-300 group-hover:scale-110 ${
+                      isActive ? 'text-heritage-gold-light' : 'text-heritage-gold-dark'
+                    }`}
+                  />
+                  <span>
+                    <span className="hidden sm:inline opacity-75 mr-1">{cat.code}.</span>
+                    {cat.shortLabel}
+                  </span>
                 </button>
               );
             })}
@@ -121,7 +151,7 @@ export function ProductsSection() {
               ) : (
                 <p className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.18em] text-heritage-brown/75">
                   <SlidersHorizontal className="w-3.5 h-3.5 text-heritage-gold-dark" />
-                  Showing {filteredProducts.length} of {allProducts.length} categories
+                  1000+ Unique Home Decor Products
                 </p>
               )}
             </div>
@@ -129,6 +159,7 @@ export function ProductsSection() {
             <div className="relative w-full sm:w-72">
               <Search className="w-4 h-4 text-heritage-gold-dark absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
               <input
+                id="products-search"
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
@@ -288,8 +319,8 @@ export function ProductsSection() {
                   </div>
 
                   {/* Card body */}
-                  <div className="flex flex-1 flex-col p-5">
-                    <h3 className="font-serif text-[1.4rem] font-semibold text-heritage-green-dark leading-snug group-hover:text-heritage-green transition-colors">
+                  <div className="flex flex-1 flex-col p-4 sm:p-5 min-w-0">
+                    <h3 className="font-serif text-[1.32rem] sm:text-[1.4rem] font-semibold text-heritage-green-dark leading-snug break-words group-hover:text-heritage-green transition-colors">
                       {product.name}
                     </h3>
                     <p className="mt-2 text-xs sm:text-[13px] text-heritage-brown/85 leading-relaxed line-clamp-3 flex-1">
@@ -308,7 +339,7 @@ export function ProductsSection() {
                     </div>
 
                     {/* Actions */}
-                    <div className="mt-4 flex items-center gap-2">
+                    <div className="mt-4 flex flex-wrap sm:flex-nowrap items-center gap-2">
                       <button
                         type="button"
                         onClick={() => setSelectedProduct(product)}

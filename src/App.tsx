@@ -10,6 +10,7 @@ import { LoadingScreen } from './components/LoadingScreen';
 import { Navbar } from './components/Navbar';
 import { ProductsSection } from './components/ProductsSection';
 import { RentalSection } from './components/RentalSection';
+import { ShopByCategorySection } from './components/ShopByCategorySection';
 import { WhyChooseUsSection } from './components/WhyChooseUsSection';
 
 export function App() {
@@ -27,11 +28,12 @@ export function App() {
         <Navbar />
         <main className="flex-1">
           <HeroSection />
-          <AboutSection />
+          <ShopByCategorySection />
           <ProductsSection />
           <RentalSection />
           <GallerySection />
           <WhyChooseUsSection />
+          <AboutSection />
           <ContactSection />
         </main>
         <Footer />

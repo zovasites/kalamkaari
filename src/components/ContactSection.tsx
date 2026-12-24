@@ -89,10 +89,10 @@ export function ContactSection() {
           subtitle="Discover our curated traditional and modern decor collections in person at Kollampalayam, Erode, or reach out instantly on WhatsApp."
         />
 
-        <div className="mt-14 grid lg:grid-cols-12 gap-8 items-stretch">
+        <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-stretch">
           {/* Left: Store Details Card */}
-          <ScrollReveal className="lg:col-span-5 flex flex-col gap-6">
-            <div className="relative rounded-3xl border border-heritage-gold/40 bg-heritage-ivory p-7 sm:p-8 shadow-heritage flex-1 flex flex-col justify-between">
+          <ScrollReveal className="lg:col-span-5 flex flex-col gap-6 min-w-0">
+            <div className="relative rounded-3xl border border-heritage-gold/40 bg-heritage-ivory p-5 sm:p-8 shadow-heritage flex-1 flex flex-col justify-between overflow-hidden">
               <CornerFlourish position="tl" />
               <CornerFlourish position="br" />
 
@@ -428,7 +428,7 @@ export function ContactSection() {
               src={BUSINESS_INFO.googleMapsEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="w-full h-[320px] sm:h-[380px] border-0 grayscale-[12%] contrast-[1.03]"
+              className="w-full h-[260px] sm:h-[340px] lg:h-[380px] border-0 grayscale-[12%] contrast-[1.03]"
             />
           </div>
           <p className="mt-2.5 text-center text-[11px] text-heritage-brown/65">

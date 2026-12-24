@@ -22,10 +22,10 @@ export function Footer() {
         aria-hidden="true"
       />
 
-      <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-16 pb-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-14 sm:pt-16 pb-28 sm:pb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-8">
           {/* Brand Column */}
-          <div className="lg:col-span-4 space-y-5">
+          <div className="sm:col-span-2 lg:col-span-4 space-y-5 min-w-0">
             <BrandLogo tone="dark" size="lg" />
             <p className="font-serif italic text-lg text-black font-medium">
               {BUSINESS_INFO.tagline}
@@ -131,7 +131,7 @@ export function Footer() {
           </div>
 
           {/* Contact Column */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-2 min-w-0">
             <h3 className="font-serif text-xl font-semibold text-black tracking-wide">
               Visit Us
             </h3>

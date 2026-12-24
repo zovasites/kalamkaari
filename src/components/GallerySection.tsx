@@ -96,7 +96,7 @@ export function GallerySection() {
           })}
         </div>
 
-        <p className="mt-8 text-center text-xs text-heritage-brown/65">
+        <p className="mt-8 text-center text-xs text-heritage-brown/65 break-words px-2">
           Representative visual showcase. Original store photography can be swapped in directly inside <code className="text-heritage-green-dark font-mono text-[11px]">public/images/</code> and <code className="text-heritage-green-dark font-mono text-[11px]">src/data/gallery.ts</code>.
         </p>
       </div>
@@ -130,7 +130,7 @@ export function GallerySection() {
                 type="button"
                 onClick={() => setActiveIndex(null)}
                 aria-label="Close gallery lightbox"
-                className="absolute -top-12 right-0 w-10 h-10 rounded-full border border-heritage-gold/50 text-heritage-ivory flex items-center justify-center hover:bg-heritage-gold hover:text-heritage-green-dark transition-colors"
+                className="absolute top-3 right-3 sm:-top-12 sm:right-0 z-20 w-10 h-10 rounded-full bg-heritage-green-dark/80 border border-heritage-gold/50 text-heritage-ivory flex items-center justify-center hover:bg-heritage-gold hover:text-heritage-green-dark transition-colors"
               >
                 <X className="w-5 h-5" />
               </button>

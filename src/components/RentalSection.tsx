@@ -318,7 +318,7 @@ export function RentalSection() {
               exit={prefersReduced ? undefined : { opacity: 0, scale: 0.94 }}
               transition={{ duration: 0.25 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-3xl overflow-hidden rounded-2xl border border-heritage-gold/50 bg-heritage-maroon-dark shadow-2xl"
+              className="relative w-full max-w-3xl max-h-[92svh] overflow-y-auto rounded-2xl border border-heritage-gold/50 bg-heritage-maroon-dark shadow-2xl"
             >
               <div className="flex items-center justify-between px-5 py-3.5 border-b border-heritage-gold/25">
                 <h3 className="font-serif text-xl sm:text-2xl font-semibold text-heritage-ivory">
