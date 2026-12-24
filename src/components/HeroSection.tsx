@@ -312,7 +312,7 @@ export function HeroSection() {
               </p>
               <a
                 href="#rentals"
-                className="mt-4 sm:mt-6 inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-[#1E2E24]/70 bg-transparent px-4 sm:px-6 py-2 sm:py-3 text-[9.5px] sm:text-xs font-semibold uppercase tracking-[0.12em] sm:tracking-[0.14em] text-[#15281D] whitespace-nowrap transition-all duration-300 hover:bg-[#0E3121] hover:text-[#FAF6EE] hover:border-[#0E3121] hover:-translate-y-0.5"
+                className="mt-4 sm:mt-6 inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-[#0E3121] px-4 sm:px-6 py-2 sm:py-3 text-[9.5px] sm:text-xs font-semibold uppercase tracking-[0.12em] sm:tracking-[0.14em] text-[#FAF6EE] whitespace-nowrap transition-all duration-300 hover:bg-[#164A32] hover:-translate-y-0.5"
               >
                 <span>Explore Rentals</span>
                 <ArrowRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
