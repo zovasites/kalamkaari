@@ -581,10 +581,12 @@ export const SALE_PRODUCTS: SaleProduct[] = [
     name: 'Marble Dust',
     category: 'material',
     shortDescription:
-      'Smooth marble dust decorative creations offering refined sculptural elegance for shelves and tabletops.',
-    imageUrl: '/images/about-showroom.jpg',
-    imageAlt: 'Refined marble dust decorative lotus bowl and figurine',
-    tags: ['marble dust', 'idol', 'sculpture'],
+      'Smooth marble dust decorative idols and sculptures—including serene meditating Lord Shiva seated on a carved tiger-skin pedestal—offering refined poise for altars and tabletops.',
+    imageUrl: '/images/mat-marble-dust.jpg',
+    imageAlt: 'Kalamkaari Home Decor white marble dust meditating Lord Shiva statue seated on a carved tiger-skin pedestal',
+    imageFit: 'contain',
+    featured: true,
+    tags: ['marble dust', 'marble', 'shiva', 'adiyogi', 'idol', 'sculpture', 'pooja', 'gift'],
   },
   {
     id: 'mat-original-marble',
@@ -592,11 +594,12 @@ export const SALE_PRODUCTS: SaleProduct[] = [
     name: 'Original Marble',
     category: 'material',
     shortDescription:
-      'Timeless original marble accents carved with poise to bring serene luxury to your home interior.',
-    imageUrl: '/images/about-showroom.jpg',
-    imageAlt: 'Carved white original marble elephant and decorative home accent',
+      'Timeless original white marble sculptures—including serene meditating Buddha seated on a carved double-lotus pedestal—bringing calm luxury to your home interior.',
+    imageUrl: '/images/mat-original-marble.jpg',
+    imageAlt: 'Kalamkaari Home Decor original white marble meditating Buddha statue seated on a carved lotus pedestal',
+    imageFit: 'contain',
     featured: true,
-    tags: ['original marble', 'stone', 'luxury'],
+    tags: ['original marble', 'marble', 'buddha', 'white marble', 'stone', 'luxury', 'gift'],
   },
   {
     id: 'mat-black-stone-mortar-pestle',
@@ -1069,10 +1072,23 @@ export const SALE_PRODUCTS: SaleProduct[] = [
     name: 'Fancy Items',
     category: 'decorative',
     shortDescription:
-      'Distinctive fancy decor accents and charming gifting pieces curated to brighten celebrations and homes.',
-    imageUrl: '/images/about-showroom.jpg',
-    imageAlt: 'Curated fancy decorative items arranged inside Kalamkaari showroom',
-    tags: ['fancy', 'gift', 'celebration'],
+      'Distinctive fancy decor accents—spanning porcelain floral vases, antique-style mantel clocks, decorative glass decanters, and brass-rimmed keepsake pieces—curated for gifting and home styling.',
+    imageUrl: '/images/decor-fancy-items-1.jpg',
+    imageAlt: 'Kalamkaari Home Decor vintage-style vases, antique brass and marble mantel clocks, and candlesticks on a wooden console',
+    galleryImages: [
+      {
+        url: '/images/decor-fancy-items-1.jpg',
+        alt: 'Kalamkaari Home Decor vintage-style vases, antique brass and marble mantel clocks, and candlesticks on a wooden console',
+        label: 'Vintage Vases & Mantel Clocks',
+      },
+      {
+        url: '/images/decor-fancy-items-2.jpg',
+        alt: 'Kalamkaari Home Decor decorative glass decanters, antique brass-rimmed dome dish, and vintage apothecary bottles',
+        label: 'Decorative Glass & Antique Accents',
+      },
+    ],
+    featured: true,
+    tags: ['fancy', 'fancy items', 'vases', 'decanter', 'clock', 'candlesticks', 'gift', 'celebration'],
   },
   {
     id: 'dec-gift-items',

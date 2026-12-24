@@ -36,10 +36,11 @@ const CATEGORY_SHORTCUTS: CategoryShortcut[] = [
   },
   {
     label: 'Marble',
-    image: '/images/about-showroom.jpg',
+    image: '/images/mat-original-marble.jpg',
     alt: 'Original marble decorative sculptures',
     icon: Gem,
     query: 'marble',
+    imageFit: 'contain',
   },
   {
     label: 'Wooden',
