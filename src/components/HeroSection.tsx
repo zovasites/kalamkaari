@@ -245,73 +245,73 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Two-Column Split Feature Cards (balanced across mobile, tablet & desktop) */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-7">
+      {/* Two-Column Split Feature Cards (side-by-side image+text on mobile, tablet & desktop) */}
+      <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5 lg:gap-7">
           {/* Card 1: Products for Sale */}
-          <article className="group grid sm:grid-cols-12 overflow-hidden rounded-2xl border border-[#E6DAC4] bg-[#F3ECE0] shadow-[0_14px_38px_-22px_rgba(30,36,24,0.22)] transition-shadow duration-300 hover:shadow-[0_20px_48px_-20px_rgba(30,36,24,0.3)]">
-            <div className="sm:col-span-5 relative min-h-[210px] sm:min-h-[260px] overflow-hidden bg-[#E7DCC9]">
+          <article className="group grid grid-cols-12 overflow-hidden rounded-2xl border border-[#E6DAC4] bg-[#F3ECE0] shadow-[0_14px_38px_-22px_rgba(30,36,24,0.22)] transition-shadow duration-300 hover:shadow-[0_20px_48px_-20px_rgba(30,36,24,0.3)]">
+            <div className="col-span-5 relative min-h-[195px] sm:min-h-[260px] overflow-hidden bg-[#E7DCC9]">
               <img
                 src="/images/mat-brass-statues.jpg"
                 alt="Handcrafted decorative brass elephant sculpture for sale"
                 loading="eager"
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
               />
             </div>
 
-            <div className="sm:col-span-7 flex flex-col items-center justify-center text-center px-6 py-8 sm:px-7 sm:py-9">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#4E4539]">
+            <div className="col-span-7 flex flex-col items-center justify-center text-center px-3.5 py-5 sm:px-7 sm:py-9 min-w-0">
+              <p className="text-[9px] sm:text-[11px] font-semibold uppercase tracking-[0.2em] sm:tracking-[0.26em] text-[#4E4539]">
                 The Collection
               </p>
-              <LotusDivider tone="dark" className="my-2.5 max-w-[110px]" />
-              <h2 className="font-serif text-3xl lg:text-[2.3rem] font-normal text-[#1B1F1B] leading-tight">
+              <LotusDivider tone="dark" className="my-2 sm:my-2.5 max-w-[90px] sm:max-w-[110px]" />
+              <h2 className="font-serif text-[1.45rem] sm:text-3xl lg:text-[2.3rem] font-normal text-[#1B1F1B] leading-[1.12]">
                 Products
                 <br />
                 for Sale
               </h2>
-              <p className="mt-3 text-xs sm:text-[13px] text-[#4E4539] leading-relaxed max-w-[230px]">
+              <p className="mt-2 sm:mt-3 text-[10.5px] sm:text-[13px] text-[#4E4539] leading-relaxed max-w-[230px]">
                 Marble &middot; Wood &middot; Brass Decorative Pieces &amp; More
               </p>
               <a
                 href="#products"
-                className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#0E3121] px-6 py-3 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-[#FAF6EE] transition-all duration-300 hover:bg-[#164A32] hover:-translate-y-0.5"
+                className="mt-4 sm:mt-6 inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-[#0E3121] px-4 sm:px-6 py-2 sm:py-3 text-[9.5px] sm:text-xs font-semibold uppercase tracking-[0.12em] sm:tracking-[0.14em] text-[#FAF6EE] whitespace-nowrap transition-all duration-300 hover:bg-[#164A32] hover:-translate-y-0.5"
               >
                 <span>Explore Collection</span>
-                <ArrowRight className="w-3.5 h-3.5" />
+                <ArrowRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
               </a>
             </div>
           </article>
 
           {/* Card 2: Brass Rentals */}
-          <article className="group grid sm:grid-cols-12 overflow-hidden rounded-2xl border border-[#E6DAC4] bg-[#F3ECE0] shadow-[0_14px_38px_-22px_rgba(30,36,24,0.22)] transition-shadow duration-300 hover:shadow-[0_20px_48px_-20px_rgba(30,36,24,0.3)]">
-            <div className="sm:col-span-5 relative min-h-[210px] sm:min-h-[260px] overflow-hidden bg-[#E7DCC9]">
+          <article className="group grid grid-cols-12 overflow-hidden rounded-2xl border border-[#E6DAC4] bg-[#F3ECE0] shadow-[0_14px_38px_-22px_rgba(30,36,24,0.22)] transition-shadow duration-300 hover:shadow-[0_20px_48px_-20px_rgba(30,36,24,0.3)]">
+            <div className="col-span-5 relative min-h-[195px] sm:min-h-[260px] overflow-hidden bg-[#E7DCC9]">
               <img
                 src="/images/trad-brass-kuthu-vilakku.jpg"
                 alt="Traditional glowing brass kuthu vilakku lamps available for event rental"
                 loading="eager"
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
               />
             </div>
 
-            <div className="sm:col-span-7 flex flex-col items-center justify-center text-center px-6 py-8 sm:px-7 sm:py-9">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#4E4539]">
+            <div className="col-span-7 flex flex-col items-center justify-center text-center px-3.5 py-5 sm:px-7 sm:py-9 min-w-0">
+              <p className="text-[9px] sm:text-[11px] font-semibold uppercase tracking-[0.2em] sm:tracking-[0.26em] text-[#4E4539]">
                 Special Occasions
               </p>
-              <LotusDivider tone="dark" className="my-2.5 max-w-[110px]" />
-              <h2 className="font-serif text-3xl lg:text-[2.3rem] font-normal text-[#1B1F1B] leading-tight">
+              <LotusDivider tone="dark" className="my-2 sm:my-2.5 max-w-[90px] sm:max-w-[110px]" />
+              <h2 className="font-serif text-[1.45rem] sm:text-3xl lg:text-[2.3rem] font-normal text-[#1B1F1B] leading-[1.12]">
                 Brass
                 <br />
                 Rentals
               </h2>
-              <p className="mt-3 text-xs sm:text-[13px] text-[#4E4539] leading-relaxed max-w-[230px]">
+              <p className="mt-2 sm:mt-3 text-[10.5px] sm:text-[13px] text-[#4E4539] leading-relaxed max-w-[230px]">
                 Traditional brass collections for weddings, poojas and celebrations.
               </p>
               <a
                 href="#rentals"
-                className="mt-6 inline-flex items-center gap-2 rounded-full border border-[#1E2E24]/70 bg-transparent px-6 py-3 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-[#15281D] transition-all duration-300 hover:bg-[#0E3121] hover:text-[#FAF6EE] hover:border-[#0E3121] hover:-translate-y-0.5"
+                className="mt-4 sm:mt-6 inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-[#1E2E24]/70 bg-transparent px-4 sm:px-6 py-2 sm:py-3 text-[9.5px] sm:text-xs font-semibold uppercase tracking-[0.12em] sm:tracking-[0.14em] text-[#15281D] whitespace-nowrap transition-all duration-300 hover:bg-[#0E3121] hover:text-[#FAF6EE] hover:border-[#0E3121] hover:-translate-y-0.5"
               >
                 <span>Explore Rentals</span>
-                <ArrowRight className="w-3.5 h-3.5" />
+                <ArrowRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
               </a>
             </div>
           </article>

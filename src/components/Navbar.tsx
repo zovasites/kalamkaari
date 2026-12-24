@@ -111,7 +111,7 @@ export function Navbar() {
 
         {/* Main Warm Ivory Navigation Bar */}
         <div
-          className={`bg-[#FAF6EE]/96 backdrop-blur-md transition-shadow duration-300 border-b border-[#E5D9C3] ${
+          className={`bg-[#FAF6EE]/95 backdrop-blur-md transition-shadow duration-300 border-b border-[#E5D9C3] ${
             scrolled ? 'shadow-[0_10px_30px_-18px_rgba(20,40,28,0.28)]' : ''
           }`}
         >
