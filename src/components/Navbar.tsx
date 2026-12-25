@@ -77,7 +77,7 @@ export function Navbar() {
             <div className="flex items-center gap-1.5 sm:gap-2 tracking-[0.14em] sm:tracking-[0.18em] uppercase font-medium text-[#EFE6D2] min-w-0">
               <Sparkles className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#E3B45A] flex-shrink-0" />
               <span className="truncate">
-                Est. {BUSINESS_INFO.sinceYear} &bull; Kollampalayam, Erode
+                Kollampalayam, Erode
               </span>
             </div>
 
