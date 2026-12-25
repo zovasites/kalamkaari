@@ -16,7 +16,7 @@ export function LoadingScreen({ visible }: LoadingScreenProps) {
           key="kalamkaari-loader"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, transition: { duration: prefersReduced ? 0.15 : 0.65, ease: [0.22, 1, 0.36, 1] } }}
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-heritage-green-dark bg-green-gradient px-6 text-center"
+          className="fixed inset-0 h-[100svh] z-[100] flex flex-col items-center justify-center bg-heritage-green-dark bg-green-gradient px-6 text-center"
           role="status"
           aria-live="polite"
           aria-label="Loading Kalamkaari Home Decor"

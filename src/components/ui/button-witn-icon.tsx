@@ -106,7 +106,7 @@ const SIZE_STYLES: Record<
   },
   md: {
     shell:
-      'h-12 p-1 ps-6 pe-14 hover:ps-14 hover:pe-6 text-xs sm:text-[13px] font-semibold uppercase tracking-[0.14em]',
+      'h-12 p-1 ps-5 pe-12 sm:ps-6 sm:pe-14 hover:ps-12 hover:pe-5 sm:hover:ps-14 sm:hover:pe-6 text-[11px] sm:text-[13px] font-semibold uppercase tracking-[0.11em] sm:tracking-[0.14em]',
     badge:
       'w-10 h-10 right-1 group-hover:right-[calc(100%-44px)]',
     iconSize: 17,
@@ -132,7 +132,7 @@ export function WhatsAppIconButton(props: WhatsAppIconButtonProps) {
   const vStyle = VARIANT_STYLES[variant];
   const sStyle = SIZE_STYLES[size];
 
-  const shellClassName = `relative inline-flex items-center justify-center rounded-full group transition-all duration-500 motion-reduce:transition-none overflow-hidden cursor-pointer whitespace-nowrap select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-heritage-gold focus-visible:ring-offset-2 ${
+  const shellClassName = `relative inline-flex max-w-full items-center justify-center rounded-full group transition-all duration-500 motion-reduce:transition-none overflow-hidden cursor-pointer whitespace-nowrap select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-heritage-gold focus-visible:ring-offset-2 ${
     fullWidth ? 'w-full' : 'w-fit'
   } ${sStyle.shell} ${vStyle.shell} ${className}`;
 

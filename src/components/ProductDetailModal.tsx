@@ -64,7 +64,7 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
     <AnimatePresence>
       {product && currentImage && (
         <div
-          className="fixed inset-0 z-[80] flex items-center justify-center p-4 sm:p-6"
+          className="fixed inset-0 z-[80] flex items-center justify-center p-3 sm:p-6"
           role="dialog"
           aria-modal="true"
           aria-labelledby="product-modal-title"
@@ -82,7 +82,7 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: 12 }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="relative z-10 w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-3xl bg-heritage-ivory border border-heritage-gold/45 shadow-2xl grid md:grid-cols-12"
+            className="relative z-10 w-full max-w-4xl max-h-[90svh] overflow-y-auto overscroll-contain rounded-2xl sm:rounded-3xl bg-heritage-ivory border border-heritage-gold/45 shadow-2xl grid grid-cols-1 md:grid-cols-12"
           >
             <CornerFlourish position="tl" className="hidden sm:block" />
             <CornerFlourish position="br" className="hidden sm:block" />
@@ -91,14 +91,14 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
               type="button"
               onClick={onClose}
               aria-label="Close product details"
-              className="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-heritage-cream/95 border border-heritage-gold/45 text-heritage-green-dark flex items-center justify-center shadow-sm hover:bg-heritage-green hover:text-heritage-ivory transition-colors"
+              className="fixed sm:absolute top-5 right-5 sm:top-4 sm:right-4 z-30 w-10 h-10 rounded-full bg-heritage-cream/95 border border-heritage-gold/45 text-heritage-green-dark flex items-center justify-center shadow-md hover:bg-heritage-green hover:text-heritage-ivory transition-colors"
             >
               <X className="w-5 h-5" />
             </button>
 
             {/* Image Side (supports multi-photo carousel) */}
-            <div className="md:col-span-6 relative bg-heritage-ivory-warm flex flex-col justify-between">
-              <div className="relative flex-1 min-h-[290px] sm:min-h-[360px] overflow-hidden bg-heritage-ivory-warm">
+            <div className="md:col-span-6 relative bg-heritage-ivory-warm flex flex-col justify-between min-w-0">
+              <div className="relative h-[270px] sm:h-[340px] md:h-auto md:flex-1 md:min-h-[400px] overflow-hidden bg-heritage-ivory-warm">
                 <AnimatePresence mode="wait">
                   <motion.img
                     key={currentImage.url}
@@ -156,7 +156,7 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
 
               {/* Thumbnail strip when product has multiple photos */}
               {images.length > 1 && (
-                <div className="flex items-center gap-2.5 p-3 bg-heritage-cream border-t border-heritage-gold/25 overflow-x-auto">
+                <div className="flex flex-nowrap items-center gap-2.5 p-3 bg-heritage-cream border-t border-heritage-gold/25 overflow-x-auto overscroll-x-contain">
                   {images.map((img, idx) => {
                     const isActive = idx === activeImageIndex;
                     return (
@@ -184,14 +184,14 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
             </div>
 
             {/* Content Side */}
-            <div className="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between gap-6">
+            <div className="md:col-span-6 p-5 sm:p-8 flex flex-col justify-between gap-6 min-w-0">
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-heritage-maroon">
                   {category ? `${category.code}. ${category.name}` : 'Collection'}
                 </p>
                 <h3
                   id="product-modal-title"
-                  className="font-serif text-3xl sm:text-4xl font-semibold text-heritage-green-dark mt-2 leading-tight"
+                  className="font-serif text-2xl sm:text-3xl lg:text-4xl font-semibold text-heritage-green-dark mt-2 leading-tight break-words"
                 >
                   {product.name}
                 </h3>

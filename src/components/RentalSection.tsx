@@ -258,8 +258,8 @@ export function RentalSection() {
                   </span>
                 </div>
 
-                <div className="flex flex-1 flex-col p-6">
-                  <h3 className="font-serif text-2xl sm:text-[1.7rem] font-semibold text-heritage-ivory leading-snug">
+                <div className="flex flex-1 flex-col p-5 sm:p-6 min-w-0">
+                  <h3 className="font-serif text-[1.45rem] sm:text-2xl lg:text-[1.7rem] font-semibold text-heritage-ivory leading-snug break-words">
                     {item.name}
                   </h3>
                   <p className="mt-2.5 text-sm text-heritage-ivory/80 leading-relaxed flex-1">
@@ -308,7 +308,7 @@ export function RentalSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.16 }}
             transition={{ duration: 0.65, delay: 0.35 }}
-            className="relative flex flex-col items-center justify-center text-center rounded-2xl border border-dashed border-heritage-gold/55 bg-black/25 backdrop-blur-sm p-8"
+            className="relative flex flex-col items-center justify-center text-center rounded-2xl border border-dashed border-heritage-gold/55 bg-black/25 backdrop-blur-sm p-6 sm:p-8 min-w-0"
           >
             <div className="w-14 h-14 rounded-full border border-heritage-gold/50 bg-heritage-gold/15 flex items-center justify-center mb-5">
               <Sparkles className="w-6 h-6 text-heritage-gold-light" />

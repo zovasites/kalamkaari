@@ -60,7 +60,7 @@ export function WhyChooseUsSection() {
           subtitle="Thoughtfully curated artistry, honest service, and timeless elegance for every corner of your home and celebration."
         />
 
-        <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {REASONS.map((item, idx) => {
             const Icon = item.icon;
             return (
@@ -71,7 +71,7 @@ export function WhyChooseUsSection() {
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.65, delay: idx * 0.08 }}
                 whileHover={prefersReduced ? undefined : { y: -6 }}
-                className="group relative rounded-2xl bg-heritage-cream border border-heritage-gold/30 p-7 shadow-sm transition-shadow duration-300 hover:shadow-heritage hover:border-heritage-gold/65"
+                className="group relative min-w-0 rounded-2xl bg-heritage-cream border border-heritage-gold/30 p-5 sm:p-7 shadow-sm transition-shadow duration-300 hover:shadow-heritage hover:border-heritage-gold/65"
               >
                 <CornerFlourish position="tr" className="opacity-40 group-hover:opacity-90 transition-opacity" />
                 <div className="flex items-center justify-between mb-6">

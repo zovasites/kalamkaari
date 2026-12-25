@@ -327,13 +327,13 @@ export function ProductsSection() {
                       {product.shortDescription}
                     </p>
 
-                    <div className="mt-3.5 pt-3 border-t border-heritage-gold/20 flex items-center justify-between text-[11px] text-heritage-brown/70">
-                      <span>
+                    <div className="mt-3.5 pt-3 border-t border-heritage-gold/20 flex items-center justify-between gap-2 text-[11px] text-heritage-brown/70">
+                      <span className="min-w-0 truncate">
                         {typeof product.price === 'number'
                           ? `${product.currency ?? '₹'}${product.price.toLocaleString('en-IN')}`
                           : 'Price on Enquiry'}
                       </span>
-                      <span className="font-medium text-heritage-maroon">
+                      <span className="font-medium text-heritage-maroon whitespace-nowrap flex-shrink-0">
                         For Sale
                       </span>
                     </div>

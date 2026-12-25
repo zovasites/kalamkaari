@@ -116,18 +116,18 @@ export function Navbar() {
           }`}
         >
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] sm:h-[80px] flex items-center justify-between gap-4">
-            {/* Official unmodified Kalamkaari logo + clean wordmark */}
+            {/* Official unmodified Kalamkaari logo + clean wordmark (visible on all views) */}
             <a
               href="#home"
-              className="inline-flex items-center gap-3 focus:outline-none rounded-xl flex-shrink-0"
+              className="inline-flex items-center gap-2 sm:gap-3 focus:outline-none rounded-xl flex-shrink-0 min-w-0"
               aria-label="Kalamkaari Home Decor - Back to top"
             >
               <BrandLogo tone="dark" size="sm" />
-              <div className="hidden sm:flex flex-col leading-none">
-                <span className="font-serif text-xl lg:text-[1.45rem] font-semibold tracking-[0.09em] text-[#0B2E1E]">
+              <div className="flex flex-col leading-none min-w-0">
+                <span className="font-serif text-[1.05rem] sm:text-xl lg:text-[1.45rem] font-semibold tracking-[0.06em] sm:tracking-[0.09em] text-[#0B2E1E] whitespace-nowrap">
                   KALAMKAARI
                 </span>
-                <span className="text-[9px] font-semibold tracking-[0.34em] uppercase text-[#8A6B32] mt-1">
+                <span className="text-[8px] sm:text-[9px] font-semibold tracking-[0.24em] sm:tracking-[0.34em] uppercase text-[#8A6B32] mt-0.5 sm:mt-1 whitespace-nowrap">
                   Home Decor
                 </span>
               </div>
